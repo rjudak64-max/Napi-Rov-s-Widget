@@ -1,3 +1,5 @@
+
+
 package com.example.napirovas
 
 import java.time.LocalDate
@@ -69,4 +71,3 @@ object RovasData {
         val idx = (dayOfYear - 1) % numbers.size
         return numbers[idx]
     }
-}
