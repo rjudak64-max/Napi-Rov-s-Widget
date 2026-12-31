@@ -47,7 +47,6 @@ private fun WidgetContent(letter: RovasEntry, number: RovasEntry) {
     ) {
         Column(
           modifier = GlanceModifier.defaultWeight().fillMaxHeight(),
-  .fillMaxHeight(),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -80,7 +79,6 @@ private fun WidgetContent(letter: RovasEntry, number: RovasEntry) {
 
         Column(
            modifier = GlanceModifier.defaultWeight().fillMaxHeight(),
- .fillMaxHeight(),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalAlignment = Alignment.CenterVertically
         ) {
