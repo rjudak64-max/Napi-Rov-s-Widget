@@ -6,6 +6,7 @@ data class RovasEntry(
     val index: Int,
     val label: String,
     val note: String
+    val glyph: String
 )
 
 object RovasData {
@@ -24,7 +25,7 @@ object RovasData {
         RovasEntry(12, "H", "12. betű"),
         RovasEntry(13, "I", "13. betű"),
         RovasEntry(14, "Í", "14. betű"),
-        RovasEntry(15, "J", "15. betű"),
+        RovasEntry(15, "J", "𐲓. betű")
         RovasEntry(16, "K", "16. betű"),
         RovasEntry(17, "AK", "17. betű"),
         RovasEntry(18, "L", "18. betű"),
